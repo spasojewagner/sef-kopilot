@@ -14,18 +14,18 @@ default-groups = ["dev"]
 [dependency-groups]
 dev = [
   # Pinned exactly so that the pre-commit hook and the local run use the same ruff.
-  "ruff==0.17.3",
+  "ruff==0.17.6",
   "mypy==2.4.1",
   "pytest>=9.2",
-  "pytest-asyncio>=1.4",
+  "pytest-asyncio>=1.5.0",
   "pytest-cov>=7.1",
-  "hypothesis>=6.170",
-  "httpx>=0.28",
+  "hypothesis>=6.170.17",
+  "httpx>=0.29.0",
   "pre-commit>=4.7",
   "types-lxml>=2026.2.16",
   "types-pyyaml>=6.0.12",
   # Reads the official PDFs of the corpus (scripts/build_corpus.py); the API does not need it.
-  "pdfplumber>=0.11.10",
+  "pdfplumber>=0.11.11",
 ]
 
 # ---------------------------------------------------------------------------
