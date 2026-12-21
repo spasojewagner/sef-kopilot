@@ -17,7 +17,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "lxml>=6.1",
+  "lxml>=6.2.1",
   "pydantic>=2.14",
   "saxonche>=13.1",
 ]
